@@ -1,0 +1,10 @@
+day_no,date,feed,fault,detail
+7,2026-11-07,orders,missing_file,orders feed not delivered
+7,2026-11-07,payments,missing_file,payments feed not delivered
+12,2026-11-12,customers,null_spike,15% of email values set to NULL
+15,2026-11-15,orders,duplicates,30 duplicated order_id rows
+18,2026-11-18,orders,volume_drop,only 150 rows instead of ~500
+18,2026-11-18,payments,volume_drop,only ~144 rows instead of ~480
+20,2026-11-20,orders,schema_drift,column 'amount' renamed to 'amt'
+23,2026-11-23,orders,outliers,"5 amounts set to 9,999,999"
+26,2026-11-26,payments,referential_break,20 payments point to non-existent order_id

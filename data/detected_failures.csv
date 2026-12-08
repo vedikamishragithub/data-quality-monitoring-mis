@@ -1,0 +1,10 @@
+run_date,feed_name,check_type,column_name,metric_value
+2026-11-07,orders,freshness,file,0.0
+2026-11-07,payments,freshness,file,0.0
+2026-11-12,customers,nulls,email,0.15
+2026-11-15,orders,duplicates,order_id,30.0
+2026-11-18,orders,volume,rows,0.7085
+2026-11-18,payments,volume,rows,0.706
+2026-11-20,orders,schema,all,2.0
+2026-11-23,orders,outliers,amount,5.0
+2026-11-26,payments,referential,order_id,20.0
