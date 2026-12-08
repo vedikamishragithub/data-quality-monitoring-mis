@@ -56,10 +56,3 @@ Failed Checks = COUNTROWS(failed_checks)
 Critical Alerts = CALCULATE(COUNTROWS(alerts), alerts[severity] = "CRITICAL")
 ```
 
-## Resume line
-Built an automated data quality monitoring system in Python and MySQL running 7 check types
-across 3 daily feeds (30 days, 9 injected faults, 100% detected), with a Power BI dashboard
-scoring table health and logging severity-ranked alerts.
-
-## Ideas to extend
-Email or Slack alert on CRITICAL, Airflow or Task Scheduler for daily runs, a `dq_thresholds` table so limits are configurable.
